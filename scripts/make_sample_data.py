@@ -76,6 +76,9 @@ PLANTED = [
     ("PR-06", "lane",         "",                 "RD-010", "LANE-6 has no printer"),
 ]
 
+# Some problems belong to a lane, not one device. The tool reports them by lane name.
+REPORTED_AS = {"PR-06": "LANE-6"}
+
 # Network problems live in data/event.json. Listed here so expected.json is complete.
 NETWORK_PLANTED = [
     ("POPUP-PAY", "NW-001", "8 terminals + 50% headroom = 12 leases, pool has only 10"),
@@ -120,7 +123,7 @@ def main() -> None:
             w.writerow(row)
 
     expected = {
-        "readiness": [{"rule": r, "asset_tag": t, "why": why} for t, _, _, r, why in PLANTED],
+        "readiness": [{"rule": r, "asset_tag": REPORTED_AS.get(t, t), "why": why} for t, _, _, r, why in PLANTED],
         "network":   [{"rule": r, "asset_tag": t, "why": why} for t, r, why in NETWORK_PLANTED],
         "recovery":  [{"rule": r, "asset_tag": t, "why": why} for t, _, r, why in RETURNS_PLANTED],
     }

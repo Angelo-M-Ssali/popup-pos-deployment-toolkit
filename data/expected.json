@@ -72,7 +72,7 @@
     },
     {
       "rule": "RD-010",
-      "asset_tag": "PR-06",
+      "asset_tag": "LANE-6",
       "why": "LANE-6 has no printer"
     }
   ],
