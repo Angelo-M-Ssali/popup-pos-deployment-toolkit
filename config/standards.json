@@ -1,0 +1,29 @@
+{
+  "_about": "The deployment standard: what 'ready' means. Change this file, not the code, when versions are approved.",
+  "os_min": {
+    "pos_handheld": "13",
+    "manager_tablet": "14"
+  },
+  "app": {
+    "name": "Pop-Up POS",
+    "min_version": "4.2.0",
+    "device_types": ["pos_handheld", "manager_tablet"]
+  },
+  "firmware_min": {
+    "payment_terminal": "2.3.0",
+    "receipt_printer": "1.8.0",
+    "scanner": "3.1.0"
+  },
+  "battery_min_pct": 80,
+  "checkin_max_hours": 24,
+  "wifi_profile": {
+    "pos_handheld": "POPUP-POS",
+    "receipt_printer": "POPUP-POS",
+    "scanner": "POPUP-POS",
+    "payment_terminal": "POPUP-PAY",
+    "manager_tablet": "POPUP-STAFF"
+  },
+  "payment_network": "POPUP-PAY",
+  "lane_kit": ["pos_handheld", "payment_terminal", "receipt_printer"],
+  "dhcp_headroom_pct": 50
+}

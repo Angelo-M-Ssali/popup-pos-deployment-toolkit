@@ -1,0 +1,128 @@
+{
+  "readiness": [
+    {
+      "rule": "RD-001",
+      "asset_tag": "SC-03",
+      "why": "scanner never enrolled in MDM"
+    },
+    {
+      "rule": "RD-002",
+      "asset_tag": "HH-06",
+      "why": "handheld OS below 13"
+    },
+    {
+      "rule": "RD-002",
+      "asset_tag": "TB-02",
+      "why": "tablet OS below 14"
+    },
+    {
+      "rule": "RD-003",
+      "asset_tag": "HH-04",
+      "why": "POS app below 4.2.0"
+    },
+    {
+      "rule": "RD-004",
+      "asset_tag": "PT-02",
+      "why": "terminal firmware below 2.3.0 (blocker)"
+    },
+    {
+      "rule": "RD-004",
+      "asset_tag": "PR-03",
+      "why": "printer firmware below 1.8.0 (warning)"
+    },
+    {
+      "rule": "RD-005",
+      "asset_tag": "PT-05",
+      "why": "no encryption keys: can't take cards"
+    },
+    {
+      "rule": "RD-006",
+      "asset_tag": "PT-07",
+      "why": "failed tamper check"
+    },
+    {
+      "rule": "RD-006",
+      "asset_tag": "PT-08",
+      "why": "tamper check never done"
+    },
+    {
+      "rule": "RD-007",
+      "asset_tag": "HH-02",
+      "why": "battery below 80%"
+    },
+    {
+      "rule": "RD-008",
+      "asset_tag": "SC-02",
+      "why": "no MDM check-in for 3 days"
+    },
+    {
+      "rule": "RD-009",
+      "asset_tag": "PT-03",
+      "why": "payment terminal off the payment network (blocker)"
+    },
+    {
+      "rule": "RD-009",
+      "asset_tag": "HH-07",
+      "why": "handheld on the wrong network (warning)"
+    },
+    {
+      "rule": "RD-010",
+      "asset_tag": "PT-01",
+      "why": "terminal paired to another lane's handheld"
+    },
+    {
+      "rule": "RD-010",
+      "asset_tag": "PR-06",
+      "why": "LANE-6 has no printer"
+    }
+  ],
+  "network": [
+    {
+      "rule": "NW-001",
+      "asset_tag": "POPUP-PAY",
+      "why": "8 terminals + 50% headroom = 12 leases, pool has only 10"
+    },
+    {
+      "rule": "NW-002",
+      "asset_tag": "PR-05",
+      "why": "reserved IP 10.21.0.25 is outside the 10.20.0.0/24 subnet"
+    },
+    {
+      "rule": "NW-002",
+      "asset_tag": "PR-07",
+      "why": "reserved IP 10.20.0.120 is inside the dynamic DHCP pool"
+    },
+    {
+      "rule": "NW-003",
+      "asset_tag": "PR-08",
+      "why": "reserved IP 10.20.0.26 is already reserved for PR-06"
+    }
+  ],
+  "recovery": [
+    {
+      "rule": "RC-001",
+      "asset_tag": "SC-04",
+      "why": "scanner not returned"
+    },
+    {
+      "rule": "RC-001",
+      "asset_tag": "HH-08",
+      "why": "handheld missing from the returns log"
+    },
+    {
+      "rule": "RC-002",
+      "asset_tag": "PR-02",
+      "why": "printer damaged: needs a vendor RMA"
+    },
+    {
+      "rule": "RC-003",
+      "asset_tag": "HH-05",
+      "why": "handheld not wiped"
+    },
+    {
+      "rule": "RC-004",
+      "asset_tag": "PT-06",
+      "why": "terminal fails tamper check on return"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "event": "Holiday Pop-Up",
+  "venue": "Riverfront Pavilion, Chicago, IL",
+  "start": "2026-12-05T09:00",
+  "end": "2026-12-07T20:00",
+  "lanes": 8,
+  "networks": [
+    {"name": "POPUP-POS",   "vlan": 20, "subnet": "10.20.0.0/24", "dhcp_start": "10.20.0.100", "dhcp_end": "10.20.0.149", "other_clients": 0},
+    {"name": "POPUP-PAY",   "vlan": 30, "subnet": "10.30.0.0/24", "dhcp_start": "10.30.0.100", "dhcp_end": "10.30.0.109", "other_clients": 0},
+    {"name": "POPUP-STAFF", "vlan": 40, "subnet": "10.40.0.0/24", "dhcp_start": "10.40.0.100", "dhcp_end": "10.40.0.119", "other_clients": 12}
+  ],
+  "reservations": [
+    {"asset_tag": "PR-01", "network": "POPUP-POS", "ip": "10.20.0.21"},
+    {"asset_tag": "PR-02", "network": "POPUP-POS", "ip": "10.20.0.22"},
+    {"asset_tag": "PR-03", "network": "POPUP-POS", "ip": "10.20.0.23"},
+    {"asset_tag": "PR-04", "network": "POPUP-POS", "ip": "10.20.0.24"},
+    {"asset_tag": "PR-05", "network": "POPUP-POS", "ip": "10.21.0.25"},
+    {"asset_tag": "PR-06", "network": "POPUP-POS", "ip": "10.20.0.26"},
+    {"asset_tag": "PR-07", "network": "POPUP-POS", "ip": "10.20.0.120"},
+    {"asset_tag": "PR-08", "network": "POPUP-POS", "ip": "10.20.0.26"}
+  ]
+}
