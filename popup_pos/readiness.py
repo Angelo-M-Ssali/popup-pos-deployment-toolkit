@@ -113,7 +113,7 @@ def check_lanes(devices: list[Device], std: dict, lanes: list[str]) -> list[Find
         missing = [t for t in kit if t not in types]
         if missing:
             found.append(Finding("RD-010", BLOCKER, lane, "Lane kit incomplete",
-                                 f"{lane} is missing: {', '.join(missing)}.",
+                                 f"{lane} is missing: {', '.join(t.replace('_', ' ') for t in missing)}.",
                                  "Assign a staged spare to the lane and run a test transaction."))
         handheld = next((d for d in in_lane if d.device_type == "pos_handheld"), None)
         for t in (d for d in in_lane if d.device_type == "payment_terminal"):
